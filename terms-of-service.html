@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service — Omnisift</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', -apple-system, sans-serif; background: #F5F0E8; color: #2D1810; }
+  .hero { background: linear-gradient(135deg, #5C3D2E 0%, #3D2518 100%); color: white; padding: 48px 24px 40px; text-align: center; }
+  .hero h1 { font-size: 32px; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.5px; }
+  .hero p { font-size: 14px; opacity: 0.7; }
+  .container { max-width: 720px; margin: -24px auto 40px; padding: 0 16px; }
+
+  .summary { background: white; border-radius: 16px; padding: 28px 24px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); border: 1px solid #E8DFD0; }
+  .summary h2 { font-size: 18px; font-weight: 700; color: #5C3D2E; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+  .summary ul { list-style: none; padding: 0; }
+  .summary li { padding: 8px 0; border-bottom: 1px solid #F0EBE3; font-size: 14px; line-height: 1.6; display: flex; align-items: flex-start; gap: 10px; }
+  .summary li:last-child { border: none; }
+  .summary li::before { content: ''; width: 6px; height: 6px; background: #5C3D2E; border-radius: 50%; flex-shrink: 0; margin-top: 7px; }
+
+  .section { background: white; border-radius: 16px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); border: 1px solid #E8DFD0; overflow: hidden; }
+  .section-header { padding: 20px 24px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; user-select: none; }
+  .section-header:hover { background: #FDFAF5; }
+  .section-header h3 { font-size: 16px; font-weight: 700; color: #2D1810; display: flex; align-items: center; gap: 10px; }
+  .section-header .num { background: #5C3D2E; color: white; width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0; }
+  .section-header .arrow { font-size: 18px; color: #9C8B7B; transition: transform 0.2s; }
+  .section-body { padding: 0 24px 24px; display: none; }
+  .section.open .section-body { display: block; }
+  .section.open .arrow { transform: rotate(180deg); }
+
+  .section-body p { font-size: 14px; line-height: 1.8; margin-bottom: 12px; color: #4A3628; }
+  .section-body ul { padding-left: 18px; margin-bottom: 14px; }
+  .section-body li { font-size: 14px; line-height: 1.8; margin-bottom: 6px; color: #4A3628; }
+
+  .callout { background: #FFF8F0; border-left: 4px solid #5C3D2E; padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 14px 0; font-size: 13px; line-height: 1.7; }
+  .callout.red { border-color: #D32F2F; background: #FFF5F5; }
+
+  .contact-card { background: #2A2A2A; color: white; border-radius: 14px; padding: 24px; margin-top: 8px; border: 1px solid #555; }
+  .contact-card h4 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .contact-card p { font-size: 14px; line-height: 1.8; color: #E0D0C0; }
+  .contact-card a { color: #FFD89C; text-decoration: none; font-weight: 600; }
+  .contact-card a:hover { text-decoration: underline; }
+
+  .footer { text-align: center; padding: 24px; font-size: 12px; color: #9C8B7B; }
+
+  @media (max-width: 600px) {
+    .hero { padding: 36px 20px 32px; }
+    .hero h1 { font-size: 26px; }
+    .container { padding: 0 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Terms of Service</h1>
+  <p>Last updated: July 2026</p>
+</div>
+
+<div class="container">
+
+<div class="summary">
+  <h2>📋 Quick Summary</h2>
+  <ul>
+    <li>Omnisift is a price comparison tool — we don't sell or ship products ourselves</li>
+    <li>Prices shown may differ from the actual price on the retailer's platform</li>
+    <li>When you tap "Buy," you leave our app and purchase directly from the retailer</li>
+    <li>Some links may earn us a small affiliate commission at no extra cost to you</li>
+    <li>You must be at least 13 years old to use Omnisift</li>
+    <li>You can delete your account anytime — your data is permanently removed</li>
+  </ul>
+</div>
+
+<div class="section open">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">1</span> What Omnisift Is</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>Omnisift is a mobile application that aggregates product information and prices from various online shopping platforms in India. The app helps you compare prices, view product details, and navigate to third-party platforms to make purchases.</p>
+    <div class="callout">
+      <strong>Omnisift is a comparison tool only.</strong> We do not sell, ship, deliver, or handle returns for any products. All purchases are completed directly on third-party platforms such as Flipkart, Amazon, Myntra, and others.
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">2</span> Price &amp; Product Disclaimer</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <div class="callout red">
+      <strong>Prices may not reflect current prices.</strong> Product prices, availability, ratings, reviews, and other information are fetched from third-party platforms and may change at any time. Omnisift does not guarantee:
+    </div>
+    <ul>
+      <li>The accuracy of any price displayed in the app</li>
+      <li>The availability or stock status of any product</li>
+      <li>The accuracy of product descriptions, specifications, ratings, or reviews</li>
+      <li>That the price shown in the app will match the price on the retailer's website or app at the time of purchase</li>
+    </ul>
+    <p>Always verify the final price, availability, and details on the retailer's platform before completing any purchase.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">3</span> Third-Party Platforms</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>When you tap "Buy" or any purchase-related button, you are redirected to a third-party shopping platform. You acknowledge that:</p>
+    <ul>
+      <li>Any transaction is solely between you and the third-party platform</li>
+      <li>Product quality, authenticity, delivery, returns, and refunds are the responsibility of the respective platform</li>
+      <li>Customer service for purchased products is handled by the retailer, not Omnisift</li>
+      <li>Each third-party platform has its own terms of service and privacy policy that govern your interactions with them</li>
+    </ul>
+    <p>We encourage you to review the terms and policies of any platform before making a purchase.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">4</span> Affiliate Links</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>Some links in the app may be affiliate links. This means that when you make a purchase through these links, Omnisift may earn a small commission at <strong>no additional cost to you</strong>.</p>
+    <p>This does not influence:</p>
+    <ul>
+      <li>The prices shown to you (prices come directly from the retailers)</li>
+      <li>The order in which products are displayed (sorted by relevance, price, and platform popularity)</li>
+      <li>Which products appear in your search results</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">5</span> Your Account</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <ul>
+      <li>You must be at least <strong>13 years of age</strong> to create an account</li>
+      <li>You are responsible for keeping your login credentials secure</li>
+      <li>One account per person — do not share your login with others</li>
+      <li>You are responsible for all activity that occurs under your account</li>
+      <li>You may delete your account permanently at any time through the app's Profile section</li>
+    </ul>
+    <p>Creating an account is optional. You can browse and compare products without an account — signing up enables wishlist sync and search history across devices.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">6</span> Acceptable Use</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>You agree <strong>not</strong> to:</p>
+    <ul>
+      <li>Use the app for any illegal or unauthorized purpose</li>
+      <li>Attempt to access, modify, or interfere with the app's systems or servers</li>
+      <li>Scrape, copy, or extract data from the app through automated means (bots, crawlers, etc.)</li>
+      <li>Reverse engineer, decompile, or disassemble any part of the app</li>
+      <li>Use the app to mislead or defraud others</li>
+      <li>Create multiple accounts for abusive purposes</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">7</span> Intellectual Property</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>The Omnisift app — including its design, logo, code, user interface, and features — is the intellectual property of Omnisift and is protected by applicable laws.</p>
+    <p>Product images, descriptions, prices, and trademarks displayed in the app belong to their respective owners and platforms. Their use in the app is for informational comparison purposes only.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">8</span> Limitation of Liability</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>To the maximum extent permitted by applicable law:</p>
+    <ul>
+      <li>Omnisift is provided <strong>"as is"</strong> without warranties of any kind, express or implied</li>
+      <li>We do not warrant that the app will be uninterrupted, error-free, or completely secure</li>
+      <li>We are not liable for any losses or damages resulting from purchases made on third-party platforms</li>
+      <li>We are not liable for price discrepancies between the app and retailer platforms</li>
+      <li>Our total liability shall not exceed the amount you paid to use the app (the app is free)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">9</span> Service Changes &amp; Account Suspension</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>We reserve the right to modify, suspend, or discontinue the app (or any feature) at any time. We may also suspend or terminate accounts that violate these Terms.</p>
+    <p>We will attempt to notify you before or promptly after any action affecting your account, except where immediate action is required to protect the app or its users.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">10</span> Changes to These Terms</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <p>We may update these Terms from time to time. The "Last updated" date at the top will reflect any changes. For significant changes, we will notify you through the app. Continued use after changes constitutes acceptance of the updated Terms.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="this.parentElement.classList.toggle('open')">
+    <h3><span class="num">11</span> Contact Us</h3>
+    <span class="arrow">▾</span>
+  </div>
+  <div class="section-body">
+    <div class="contact-card">
+      <h4>Questions about these Terms?</h4>
+      
+      <p>Email: <a href="mailto:omnisiftsupport@gmail.com">omnisiftsupport@gmail.com</a></p>
+      <p>App: Omnisift</p>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  © 2026 Omnisift. All rights reserved.
+</div>
+
+</body>
+</html>
